@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Acme Help Center</title>
+<link rel="canonical" href="https://acme.test/help">
+<meta property="og:title" content="Acme Help Center">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "@id": "https://acme.test/#site", "name": "Acme", "url": "https://acme.test/"},
+    {"@type": "Organization", "@id": "https://acme.test/#org", "name": "Acme", "url": "https://acme.test/"},
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://acme.test/"},
+        {"@type": "ListItem", "position": 2, "name": "Help"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Do you ship abroad?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes, to 40 countries."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body></body>
+</html>

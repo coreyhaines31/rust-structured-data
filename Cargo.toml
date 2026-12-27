@@ -1,0 +1,18 @@
+[package]
+name = "sdcheck"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"
+description = "Checks the JSON-LD structured data on one web page"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-structured-data"
+readme = "README.md"
+keywords = ["json-ld", "schema-org", "seo", "structured-data"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+[profile.release]
+strip = true
